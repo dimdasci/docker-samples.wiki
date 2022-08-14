@@ -10,11 +10,13 @@ Then we can launch container with attached current directory as a working volume
 
 The downsize of this approach is unknown set of libraries available in the package. The size of the scipy image is 3.11 GB.
 
+So we are developed a custom image based on python-3.9 
 
-This image provides a container with slim python and jupyter notebook installed. Local working directory is mounted to the container to provide local development.
+An example of building an image and running a container with it are following.
 
-# Jupyter Lab
+`docker build --build-arg REQUIREMENTS='requirements.txt' -t dimdasci/jupyter:light .`
 
-This image provides a container with slim python and jupyter lab installed. Local working directory is mounted to the container to provide local development.
+`docker run -it --rm -p 8888:8888 -v "${PWD}":/home/dim/work dimdasci/jupyter:light`
+
 
 
