@@ -29,3 +29,10 @@ An example of building an image and running a container with it are following.
 
 - [Ссборка AIRFLOW + POSTGRESQL + METABASE](https://www.youtube.com/watch?v=rIC8p7xHT4E&t=481s)
 
+# Cloud deployment
+
+## YC
+- https://cloud.yandex.ru/docs/cos/tutorials/vm-create-with-second-disk
+- https://cloud.yandex.ru/docs/cos/tutorials/ig-with-containers
+- https://www.youtube.com/watch?v=fCQ8ogMHSoo
+ 
