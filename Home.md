@@ -19,4 +19,13 @@ An example of building an image and running a container with it are following.
 `docker run -it --rm -p 8888:8888 -v "${PWD}":/home/dim/work dimdasci/jupyter:light`
 
 
+# Postgres
+
+- [Official image](https://hub.docker.com/_/postgres)
+- [Docker compose example](https://github.com/asaikali/docker-compose-postgres)
+- [Creating and filling a Postgres DB with Docker compose](https://levelup.gitconnected.com/creating-and-filling-a-postgres-db-with-docker-compose-e1607f6f882f) another example 
+ 
+# Data Platform
+
+- [Ссборка AIRFLOW + POSTGRESQL + METABASE](https://www.youtube.com/watch?v=rIC8p7xHT4E&t=481s)
 
