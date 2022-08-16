@@ -40,6 +40,8 @@ An example of building an image and running a container with it are following.
 
 The actions below are based on Docker's manual [Deploying Docker containers on ECS](https://docs.docker.com/cloud/ecs-integration/).
 
+We will use docker-compose.yml from https://github.com/dimdasci/docker-samples/tree/main/postgres. 
+
 1. Run `docker context create ecs dimecscontext` to create an ECS context with existing AWS profile (default with Admnistrator user)
 1. Check if context was created with `docker context ls`
 1. Switch content to the created one by `docker context use dimecscontext`
