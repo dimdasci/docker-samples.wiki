@@ -35,4 +35,19 @@ An example of building an image and running a container with it are following.
 - https://cloud.yandex.ru/docs/cos/tutorials/vm-create-with-second-disk
 - https://cloud.yandex.ru/docs/cos/tutorials/ig-with-containers
 - https://www.youtube.com/watch?v=fCQ8ogMHSoo
+
+## AWS ECS
+
+The actions below are based on Docker's manual [Deploying Docker containers on ECS](Deploying Docker containers on ECS).
+
+1. Run `docker context create ecs dimecscontext` to create an ECS context with existing AWS profile (default with Admnistrator user)
+1. Check if context was created with `docker context ls`
+1. Switch content to the created one by `docker context use dimecscontext`
+1. Then run `docker compose up` to convert docker-compose.yml into CloudFormation format and launch containers over ECS.
+1. Now we can check status at CloudFormation.
+1. After containers were launched we can get public IP at EC2 console / Load Balancing / Load Balancers / DNS name
+1. Persistent storage was created at EFS as postgres_db_volume.
+1. Now we stop and remove containers with `docker compose down` command.
+
+
  
