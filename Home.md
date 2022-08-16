@@ -46,8 +46,12 @@ The actions below are based on Docker's manual [Deploying Docker containers on E
 1. Then run `docker compose up` to convert docker-compose.yml into CloudFormation format and launch containers over ECS.
 1. Now we can check status at CloudFormation.
 1. After containers were launched we can get public IP at EC2 console / Load Balancing / Load Balancers / DNS name
+1. We can access Metabase by the balancer URI and port 3000.
 1. Persistent storage was created at EFS as postgres_db_volume.
-1. Now we stop and remove containers with `docker compose down` command.
+1. Now we stop and remove containers with `docker compose down` command. This command deleted everything but EFS volume.
+1. Now run containers once again with `docker compose up`.
+1. New Load Balancer was created so we got a new URI to launch service.
+1. And the Metabase started with saved configuration. So the data persists.
 
 
  
